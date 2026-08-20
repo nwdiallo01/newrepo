@@ -1,0 +1,1 @@
+I hope to gain skills I will be able to use to contribute to the company that will hire me as an entry level Data Analyst.  I also hope to be able to enroll in other courses to gain additional skills that will make well rounded as an Analyst.
